@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+header {
+  background-image: url("images/desktop/image-header.jpg");
+  height: 100vh;
+  background-size: cover;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  align-items: center;
+  color: white;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+.last-child {
+  padding: 10px 12px;
+  background-color: white;
+  color: black;
+  border-radius: 20px;
+}
+.last-child:hover{
+  background-color:rgba(255, 255, 255, 0.5) ;
+  cursor: pointer;  
+   transition: 0.5s ease-in-out  ; 
+}
+header div {
+  text-align: center;
+  color: white;
+  margin-top: 30vh;
+}
+header img {
+  margin-top: 10vh;
+  height: 150px;
+}
+header .ogo {
+  font-size: 70px;
+}
+div .asd {
+  display: flex;
+  justify-content: space-between;
+}
+
+.one .two,
+.one .five,
+.one .eight {
+  display: flex;
+  align-items: center;
+}
+.link{
+  text-decoration: wavy underline hsl(51, 100%, 49%) 3px;
+  cursor: pointer;
+}
+.link:hover{
+  text-decoration-style: solid;
+}
+.link-2{
+   text-decoration: wavy underline hsl(7, 99%, 70%) 3px;
+  cursor: pointer;
+}
+.link-2:hover{
+  text-decoration-style: solid ;
+
+}
+.two div,
+.five div {
+  width: 50%;
+}
+.five img,
+.two img {
+  width: 100%;
+}
+.one .eight .nine {
+  background-image: url(images/desktop/image-graphic-design.jpg);
+  width: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 20px;
+  padding-top: 50vh;
+  text-align: center;
+}
+.one .eight .ten {
+  background-image: url(images/desktop/image-photography.jpg);
+  width: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 20px;
+  padding-top: 50vh;
+  text-align: center;
+}
+.eleven{
+  background-color: white;
+  padding: 100px;
+  text-align: center;
+}
+.eleven .odd{
+  display:flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.thirteen img,.fourteen img,.fifteen img{
+  border-radius: 100px;
+  width: 20px;
+}
+.eleven .twelve{
+color: grey;
+}
+aside p{
+  font-size: small;
+}
+.sixteen{
+   width: 70px;
+   display: flex;
+}
+footer{
+  background-color: hsl(167, 34%, 41%);
+  padding-top:50px;
+  align-items: center;
+  color:hsl(167, 34%, 41%);
+  text-align: center;
+}
+footer h1{
+  display: flex;
+  justify-content: center;
+  color:hsl(167, 40%, 24%);
+  gap: 10px;
+}
+footer aside {
+  display:flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 50px;
+}
+footer aside a{
+  color:hsl(167, 40%, 24%);
+  text-decoration: none;
+  align-items: center;
+}
+footer aside a:hover{
+  text-decoration: solid underline;
+  color: white;
+}
+footer div img{
+  justify-content: center;
+  margin-top: 50px;
+  gap: 40px;
+}
+footer div img:hover{
+   filter: brightness(0) invert(1);
+}
